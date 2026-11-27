@@ -1,2 +1,2 @@
 # Children-ADHD-Disease-Detection-Using-Pose-Estimation-Technique
-This project uses AI and pose estimation techniques to analyze children's body movements and activity patterns to identify behaviors associated with ADHD, such as hyperactivity, restlessness, and excessive movements. It aims to support early screening and help parents and healthcare professionals identify children who may need further evaluation.
+This project uses AI and pose estimation techniques to analyze baby body movements and activity patterns to identify behaviors associated with ADHD, such as hyperactivity, restlessness, and excessive movements. It aims to support early screening and help parents and healthcare professionals identify children who may need further evaluation.
